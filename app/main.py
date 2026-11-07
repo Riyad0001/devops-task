@@ -1,6 +1,8 @@
 """Minimal Flask app for the DevOps Intern screening task."""
 from flask import Flask, jsonify
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 
 
